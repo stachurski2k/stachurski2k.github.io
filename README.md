@@ -1,3 +1,3 @@
 # stachurski2k.github.io
 
-Personal portfolio site, deployed via GitHub Pages at https://stachurski2k.github.io/
+Osobista strona portfolio, publikowana przez GitHub Pages pod adresem https://stachurski2k.github.io/
